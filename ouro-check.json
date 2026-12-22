@@ -1,0 +1,15 @@
+{
+  "walks": [
+    {
+      "surface": "site",
+      "flow": "read what Drift does with my data, or get help connecting, including from a wrong address",
+      "seats": {
+        "a new person": "Each page opens on its title and what Drift is, and links to the other from the top. A wrong address used to show GitHub's page, with no way back to Drift; it now offers support, and privacy from the top.",
+        "someone on a screen reader or a keyboard": "Skip to content comes first, the page you are on is marked, and Tab reaches every link in reading order with its ring.",
+        "someone with text at 200%": "Nothing runs off the side at 390 wide; the links at the top move under the name."
+      },
+      "copy": [{ "where": "the not-found page's button", "candidates": ["Home", "Drift support", "Get help with Drift"], "chosen": "Get help with Drift" }],
+      "walked": ["walks/privacy.png", "walks/support.png", "walks/not-found.png", "walks/not-found-large-text.png"]
+    }
+  ]
+}

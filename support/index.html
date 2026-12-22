@@ -1,31 +1,30 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Drift Remote Support</title>
   <meta name="description" content="Help connecting Drift Remote, the iPhone and iPad remote, and how to reach the developer.">
-  <style>
-    :root { color-scheme: dark; background: #07080b; color: #f5f6f2; font-family: ui-rounded, -apple-system, BlinkMacSystemFont, "SF Pro Rounded", sans-serif; }
-    body { margin: 0; background: linear-gradient(145deg, #0d1017, #07080b 55%); min-height: 100vh; }
-    main { box-sizing: border-box; width: min(720px, 100%); margin: 0 auto; padding: 72px 24px 96px; }
-    h1 { font-size: clamp(36px, 8vw, 64px); line-height: 1; letter-spacing: -0.045em; margin: 0 0 16px; }
-    h2 { font-size: 20px; margin: 36px 0 8px; }
-    p, li { color: #a7acb8; line-height: 1.65; font-size: 16px; }
-    strong, a { color: #f5f6f2; }
-    a { text-decoration-color: #7d8dff; text-underline-offset: 4px; }
-    .card { margin-top: 36px; padding: 24px; border-radius: 24px; background: #12151c; border: 1px solid rgba(255,255,255,.12); }
-  </style>
+  <link rel="stylesheet" href="/drift-remote-privacy/ouro/ouro-base.css">
+  <link rel="stylesheet" href="/drift-remote-privacy/ouro/ouro-theme.css">
+  <link rel="stylesheet" href="/drift-remote-privacy/ouro/ouro-plain.css">
+  <link rel="stylesheet" href="/drift-remote-privacy/brand.css">
 </head>
-<body>
-  <main>
+<body class="ouro-site">
+  <script src="/drift-remote-privacy/ouro/ouro-fragment-focus.js"></script>
+  <a class="ouro-skip-link" href="#main">Skip to content</a>
+  <header class="ouro-page ouro-site-head">
+    <span>Drift Remote</span>
+    <nav aria-label="Main"><a class="ouro-nav-link" href="/drift-remote-privacy/">Privacy</a><a class="ouro-nav-link" href="/drift-remote-privacy/support/" aria-current="page">Support</a></nav>
+  </header>
+  <main id="main" tabindex="-1" class="ouro-page ouro-focus-target">
     <h1>Drift Remote Support</h1>
     <p>Drift turns your iPhone or iPad into a Bluetooth remote, with a trackpad and Back, Home and Play/Pause, for another iPhone or iPad you choose. There is no receiver app to install.</p>
 
     <h2>Connecting</h2>
     <ol>
       <li>Keep Drift open on the device you hold.</li>
-      <li>Wake and unlock the iPhone or iPad you want to control. Drift may connect automatically.</li>
+      <li>Wake and unlock the iPhone or iPad you want to control. Drift may connect by itself.</li>
       <li>If it doesn’t, open Settings › Bluetooth on that device and choose Drift Remote.</li>
     </ol>
     <p>To control an iPhone, first turn on Settings › Accessibility › Touch › AssistiveTouch on that iPhone.</p>
@@ -36,13 +35,11 @@
     <h2>Good to know</h2>
     <ul>
       <li>Drift works only while it is open on your device.</li>
-      <li>Drift has no account, no analytics and no app-operated server. See the <a href="../">privacy policy</a>.</li>
+      <li>Drift has no account, no analytics and no app-operated server. See the <a href="/drift-remote-privacy/">privacy policy</a>.</li>
     </ul>
 
-    <section class="card">
-      <h2>Contact</h2>
-      <p>Email <a href="mailto:ari@mendelow.me">ari@mendelow.me</a> with your device models and system versions, and what you tried.</p>
-    </section>
+    <h2>Contact</h2>
+    <p>Email <a href="mailto:ari@mendelow.me">ari@mendelow.me</a> with your device models and system versions, and what you tried.</p>
   </main>
 </body>
 </html>
