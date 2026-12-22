@@ -1,0 +1,11 @@
+/* Drift's look: Ouro's tokens and nothing else. The column, margins, type and spacing come from ouro/. */
+:root {
+  color-scheme: dark;
+  --background: #07080b;
+  --foreground: #f5f6f2;
+  --muted-foreground: #a7acb8;
+  --primary: #7d8dff;
+  --primary-foreground: #07080b;
+  --ring: #7d8dff;
+  --font-sans: ui-rounded, -apple-system, BlinkMacSystemFont, "SF Pro Rounded", sans-serif;
+}
