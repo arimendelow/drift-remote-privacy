@@ -1,8 +1,8 @@
-# Drift Remote privacy and support
+# Drift Remote's old privacy and support pages
 
-This repository publishes the privacy policy and support page for the Drift Remote iPhone and iPad app.
+These pages only forward to where Drift's pages live now, <https://mendelow.me/drift/>, whose source is [ourostack/drift](https://github.com/ourostack/drift).
 
-- Privacy: <https://arimendelow.github.io/drift-remote-privacy/>, the policy text in `PrivacySite/index.html` in arimendelow/drift-remote.
-- Support: <https://arimendelow.github.io/drift-remote-privacy/support/>
+- <https://arimendelow.github.io/drift-remote-privacy/> forwards to <https://mendelow.me/drift/privacy/>
+- <https://arimendelow.github.io/drift-remote-privacy/support/> forwards to <https://mendelow.me/drift/support/>
 
-The pages are plain HTML on [Ouro UI](https://ui.ouroboros.bot/docs/static-css/). `ouro/` holds its files, which Ouro Current updates, so leave them as they are. The look is in `brand.css`.
+Older versions of Drift Remote and its App Store listing link here, so keep this repository and its GitHub Pages site.
